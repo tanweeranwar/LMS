@@ -1,5 +1,40 @@
 erDiagram
   Authors ||--o{ BookAuthors : writes
   Books ||--o{ BookAuthors : includes
-  Members ||--o{ Loans : makes
-  Books ||--o{ Loans : is_loaned
+  Members ||--o{ Loans : ""makes""
+  Books ||--o{ Loans : ""is loaned""
+  AspNetUsers ||--o{ AspNetUserRoles : ""has""
+  AspNetRoles ||--o{ AspNetUserRoles : ""contains""
+
+  Authors {
+    int Id
+    string FirstName
+    string LastName
+  }
+  Books {
+    int Id
+    string Isbn
+    string Title
+    datetime PublishedOn
+    int TotalCopies
+    int AvailableCopies
+  }
+  Members {
+    int Id
+    string MembershipNo
+    string FirstName
+    string LastName
+    string Email
+    string Phone
+    datetime JoinedOn
+    bool IsActive
+  }
+  Loans {
+    int Id
+    int BookId
+    int MemberId
+    datetime IssuedOn
+    datetime DueOn
+    datetime ReturnedOn
+    int Status
+  }

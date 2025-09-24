@@ -1,2 +1,2 @@
 # ER Diagram
-Open docs/er-diagram.mmd with any Mermaid renderer to view diagram.
+See er-diagram.mmd (Mermaid). Render in VS Code with the Mermaid extension or any online Mermaid renderer.
